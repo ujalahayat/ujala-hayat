@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ujala Hayat</title>
+<meta name="claude:search" content="Portfolio website of visual artist and writer Ujala Hayat. Browse selected works by series, read the artist statement, exhibitions and education, and find contact details. Gallery-white layout with large images and a zoom viewer.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* Plan: gallery-white wall, ink text, gold from the gilded eggs and frames. Wide image grids, text in a narrow left column. */
+:root{--wall:#f5f4f1;--ink:#1d1a17;--mute:#6d675f;--gold:#9a7424;--line:#dcd8d0;--deep:#14110f;
+--display:"Cormorant Garamond",Georgia,"Times New Roman",serif;--body:"Jost",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;overflow-x:clip;background:var(--wall);color:var(--ink);font:300 17px/1.7 var(--body)}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--wall) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top div{max-width:1280px;margin:0 auto;padding:14px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{font-family:var(--display);font-size:24px;letter-spacing:.08em;text-decoration:none;text-transform:uppercase}
+nav{display:flex;gap:22px;flex-wrap:wrap;font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--gold)}
+</style>
+<header class="top"><div><a class="brand" href="#top">Ujala Hayat</a>
+<nav aria-label="Sections"><a href="#about">About</a><a href="#work">Work</a><a href="#cv">Exhibitions</a><a href="#contact">Contact</a></nav></div></header>
+
+<style>
+.hero{position:relative;background:var(--deep);color:#f5f1e8;overflow:hidden}
+.hero img{width:100%;height:min(86vh,820px);min-height:520px;object-fit:cover;object-position:50% 60%;opacity:.82}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,17,15,.35) 0%,rgba(20,17,15,0) 30%,rgba(20,17,15,.88) 100%)}
+.hero .cap{position:absolute;z-index:2;left:0;right:0;bottom:0;max-width:1280px;margin:0 auto;padding:0 24px 56px;display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap}
+.hero p.role{margin:0 0 18px;font-size:13px;letter-spacing:.32em;text-transform:uppercase;color:#d8b25e}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(64px,11vw,160px);line-height:.88;margin:0;letter-spacing:-.015em}
+.hero h1 em{font-style:italic;color:#e9d9b4}
+.hero p.lede{font-family:var(--display);font-style:italic;font-size:clamp(20px,2vw,26px);line-height:1.35;margin:0;max-width:26ch;color:#e6dfd0}
+</style>
+<main id="top">
+<section class="hero">
+<img src="studio.jpg" alt="Oil paintings of women in saris and shawls leaning against a studio wall, the artist seated among them" width="1600" height="1066">
+<div class="cap"><div><p class="role">Visual artist &amp; writer</p><h1>Ujala <em>Hayat</em></h1></div>
+<p class="lede">Pregnancy as a metaphor for inhabitation, and the body as a place where society leaves its marks.</p></div>
+</section>
+
+<style>
+.wrap{max-width:1280px;margin:0 auto;padding:0 24px}
+.section{padding-top:112px}
+.label{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin:0 0 14px}
+h2{font-family:var(--display);font-weight:400;font-size:clamp(40px,5.6vw,76px);line-height:1.05;margin:0 0 22px}
+.about{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:56px;align-items:start}
+.about img{width:100%;height:auto;filter:contrast(1.02)}
+.about p{max-width:62ch;margin:0 0 1.1em}
+@media(max-width:820px){.about{grid-template-columns:1fr;gap:28px}.about img{max-width:360px}}
+</style>
+<section class="section wrap" id="about"><div class="about">
+<img src="portrait.jpg" alt="Black and white photograph of Ujala Hayat seated beside a large sheet of paper" width="569" height="845" loading="lazy">
+<div><p class="label">Artist bio</p><h2>Practice</h2>
+<p>Ujala Hayat is a multidisciplinary visual artist and writer. Her work explores societal constructs of gender, examining the relationship between women, their bodies, and the societies they inhabit, and cultivating dialogue between subject and social context.</p>
+<p>Informed by a deeply personal confrontation with identity and the constraints of patriarchy, her practice weaves together the personal and the political. Employing both traditional and contemporary media, she uses pregnancy as a metaphor for inhabitation, challenging the notion of women as purely reproductive or ornamental and subverting dominant cultural narratives.</p>
+<p>Her work has been shown at the Lahore Biennale, COMO Museum and Sharjah Art Fair, among numerous other group exhibitions. She seeks to foster critical dialogue around cultural conditioning, reclaiming and redefining the structures that restrict women&rsquo;s autonomy.</p></div>
+</div></section>
+
+<style>
+.series{padding:72px 0 0;margin-top:72px;border-top:1px solid var(--line);counter-increment:s}
+#work{counter-reset:s}
+.series header h3::before{content:"0" counter(s);display:block;font-family:var(--body);font-size:12px;letter-spacing:.3em;color:var(--gold);margin-bottom:14px}
+.series header{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:56px;margin-bottom:36px;align-items:start}
+.series header h3{font-family:var(--display);font-weight:400;font-style:italic;font-size:clamp(34px,4.6vw,60px);line-height:1;margin:0}
+.series header .meta{margin:12px 0 0;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.series header p{margin:0 0 1em;max-width:62ch}
+.masonry{columns:3 260px;column-gap:32px}
+.masonry.cols4{columns:4 200px}
+.masonry figure{margin:0 0 36px;break-inside:avoid}
+figcaption{margin-top:10px;font-size:12.5px;letter-spacing:.05em;color:var(--mute);line-height:1.45}
+.zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.zoom img{width:100%;height:auto;transition:opacity .2s}.zoom:hover img{opacity:.9}
+.series.dark{background:var(--deep);color:#ece7de;margin-inline:calc(50% - 50vw);padding:96px calc(50vw - 50%) 56px;border-top:0;margin-top:96px}
+.series.dark header h3{font-size:clamp(28px,3.4vw,46px)}
+.series.dark header h3::before{color:#d8b25e}
+.series.dark .meta,.series.dark figcaption{color:#a39c90}
+.series.dark header p{color:#d9d3c7}
+.glossary{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 36px;margin:0 0 .5em;padding:0}
+.glossary div{border-top:1px solid var(--line);padding:12px 0}
+.glossary dt{font-family:var(--display);font-size:22px;color:var(--gold)}
+.glossary dd{margin:0;font-size:15px;color:var(--mute);line-height:1.55}
+@media(max-width:820px){.series header{grid-template-columns:1fr;gap:16px}}
+</style>
+<section class="section wrap" id="work"><p class="label">Selected works</p><h2>Work</h2>
+
+<article class="series" style="border-top:0;margin-top:24px">
+<header><div><h3>Duck Duck Goose</h3><p class="meta">2022<br>Wood sculpture, gold leaf and text on handmade paper<br>3 x 1.5 in, variable</p></div>
+<div><p>This body of work reinterprets the fable of &ldquo;The Goose That Laid Golden Eggs.&rdquo; The egg becomes a symbol of female fertility, drawing attention to how women&rsquo;s bodies are commodified for their reproductive potential. The project interrogates the cultural and moral frameworks that govern bodily autonomy, and asks who benefits when fertility is idealized, controlled or extracted.</p>
+<p>Using Aesop&rsquo;s fable as a reference point, the paper works dissect the narrative through annotated, handwritten reflections.</p></div></header>
+<div class="masonry"><figure class=""><button class="zoom" data-src="ddg-installation.jpg" data-cap="Duck Duck Goose, 2022. Installation view"><img src="ddg-installation.jpg" alt="Five egg-shaped sculptures on a white shelf, one covered in gold leaf" loading="lazy"></button><figcaption>Duck Duck Goose, 2022. Installation view</figcaption></figure><figure class=""><button class="zoom" data-src="ddg-egg.jpg" data-cap="Duck Duck Goose, 2022. Gold leaf egg on wooden stand"><img src="ddg-egg.jpg" alt="Duck Duck Goose, 2022. Gold leaf egg on wooden stand" loading="lazy"></button><figcaption>Duck Duck Goose, 2022. Gold leaf egg on wooden stand</figcaption></figure><figure class=""><button class="zoom" data-src="ddg-notes-a.jpg" data-cap="Duck Duck Goose, 2022. Annotated fable on handmade paper"><img src="ddg-notes-a.jpg" alt="Duck Duck Goose, 2022. Annotated fable on handmade paper" loading="lazy"></button><figcaption>Duck Duck Goose, 2022. Annotated fable on handmade paper</figcaption></figure><figure class=""><button class="zoom" data-src="ddg-notes-b.jpg" data-cap="Duck Duck Goose, 2022. Annotated fable, detail with magnifier"><img src="ddg-notes-b.jpg" alt="Duck Duck Goose, 2022. Annotated fable, detail with magnifier" loading="lazy"></button><figcaption>Duck Duck Goose, 2022. Annotated fable, detail with magnifier</figcaption></figure><figure class=""><button class="zoom" data-src="ddg-exhibition.jpg" data-cap="Duck Duck Goose, 2022. Exhibition documentation"><img src="ddg-exhibition.jpg" alt="Duck Duck Goose, 2022. Exhibition documentation" loading="lazy"></button><figcaption>Duck Duck Goose, 2022. Exhibition documentation</figcaption></figure></div>
+<dl class="glossary" style="margin-top:36px">
+<div><dt>Countryman</dt><dd>Man as the default, the opposite of woman; the subject in control of the narrative.</dd></div>
+<div><dt>Goose</dt><dd>A feminized, reproductive figure, perhaps a stand-in for the &ldquo;dame,&rdquo; marked primarily by her ability to produce.</dd></div>
+<div><dt>Golden Egg</dt><dd>A prized and commodified unit, both biologically foundational and symbolically potent. Often a source of conflict, control and extraction.</dd></div>
+<div><dt>Single</dt><dd>Suggests the biological capacity for singular, measured release: timed, monitored, regulated.</dd></div>
+<div><dt>Possessed</dt><dd>To be held, influenced or owned; an object of value claimed by another.</dd></div>
+<div><dt>Market</dt><dd>A space for exchange where bodies and capacities become commodities. The rules of the marketplace shift with geography, power and geopolitics.</dd></div></dl>
+</article>
+
+<article class="series">
+<header><div><h3>Unwoman &amp; Hallucinations</h3><p class="meta">Unwoman, 2023, photo manipulation, inkjet on photopaper scroll, 3.5 x 54 in<br>Hallucinations, 2018, photo manipulation, digital C print, 2 x 3 in</p></div>
+<div><p>These works explore the occupation of the body. The notion of a microscopic being growing into a predator inside me, eroding my identity and physical state, terrifies me.</p>
+<p>The pictorial progression depicts a hallucination that often creeps up unannounced: a tussle between the predator (embryo) and the prey (hosting body).</p></div></header>
+<div class="masonry"><figure class=""><button class="zoom" data-src="unwoman-scroll.jpg" data-cap="Unwoman, 2023. Inkjet on photopaper scroll, 3.5 x 54 in"><img src="unwoman-scroll.jpg" alt="Unwoman, 2023. Inkjet on photopaper scroll, 3.5 x 54 in" loading="lazy"></button><figcaption>Unwoman, 2023. Inkjet on photopaper scroll, 3.5 x 54 in</figcaption></figure><figure class=""><button class="zoom" data-src="unwoman-installed.jpg" data-cap="Unwoman, 2023. Exhibition documentation"><img src="unwoman-installed.jpg" alt="Unwoman, 2023. Exhibition documentation" loading="lazy"></button><figcaption>Unwoman, 2023. Exhibition documentation</figcaption></figure><figure class=""><button class="zoom" data-src="hall-1.jpg" data-cap="Hallucinations, 2018. Digital C print, 2 x 3 in"><img src="hall-1.jpg" alt="Hallucinations, 2018. Digital C print, 2 x 3 in" loading="lazy"></button><figcaption>Hallucinations, 2018. Digital C print, 2 x 3 in</figcaption></figure><figure class=""><button class="zoom" data-src="hall-2.jpg" data-cap="Hallucinations, 2018. Digital C print, 2 x 3 in"><img src="hall-2.jpg" alt="Hallucinations, 2018. Digital C print, 2 x 3 in" loading="lazy"></button><figcaption>Hallucinations, 2018. Digital C print, 2 x 3 in</figcaption></figure><figure class=""><button class="zoom" data-src="hall-3.jpg" data-cap="Hallucinations, 2018. Digital C print, 2 x 3 in"><img src="hall-3.jpg" alt="Hallucinations, 2018. Digital C print, 2 x 3 in" loading="lazy"></button><figcaption>Hallucinations, 2018. Digital C print, 2 x 3 in</figcaption></figure><figure class=""><button class="zoom" data-src="hall-installed.jpg" data-cap="Hallucinations, 2018. Exhibition documentation"><img src="hall-installed.jpg" alt="Hallucinations, 2018. Exhibition documentation" loading="lazy"></button><figcaption>Hallucinations, 2018. Exhibition documentation</figcaption></figure></div>
+</article>
+
+<article class="series">
+<header><div><h3>Synthesis</h3><p class="meta">Silicone, human hair and needle mounted in wooden frame, 6 x 6 in<br>Human hair stitched on canvas print, 5 x 4 in<br>Untitled, 2023, newspaper cutting on photoprint, 2.5 x 2.5 in</p></div>
+<div><p>Small, close works made from hair, silicone, thread and print, where the body is handled as material.</p></div></header>
+<div class="masonry cols4"><figure class=""><button class="zoom" data-src="synthesis-hair.jpg" data-cap="Synthesis. Silicone, human hair and needle mounted in wooden frame, 6 x 6 in"><img src="synthesis-hair.jpg" alt="Synthesis. Silicone, human hair and needle mounted in wooden frame, 6 x 6 in" loading="lazy"></button><figcaption>Synthesis. Silicone, human hair and needle mounted in wooden frame, 6 x 6 in</figcaption></figure><figure class=""><button class="zoom" data-src="synthesis-hoop.jpg" data-cap="Synthesis. Human hair stitched on canvas print, 5 x 4 in"><img src="synthesis-hoop.jpg" alt="Synthesis. Human hair stitched on canvas print, 5 x 4 in" loading="lazy"></button><figcaption>Synthesis. Human hair stitched on canvas print, 5 x 4 in</figcaption></figure><figure class=""><button class="zoom" data-src="untitled-a.jpg" data-cap="Untitled, 2023. Newspaper cutting on photoprint, 2.5 x 2.5 in"><img src="untitled-a.jpg" alt="Untitled, 2023. Newspaper cutting on photoprint, 2.5 x 2.5 in" loading="lazy"></button><figcaption>Untitled, 2023. Newspaper cutting on photoprint, 2.5 x 2.5 in</figcaption></figure><figure class=""><button class="zoom" data-src="untitled-b.jpg" data-cap="Untitled, 2023. Newspaper cutting on photoprint, 2.5 x 2.5 in"><img src="untitled-b.jpg" alt="Untitled, 2023. Newspaper cutting on photoprint, 2.5 x 2.5 in" loading="lazy"></button><figcaption>Untitled, 2023. Newspaper cutting on photoprint, 2.5 x 2.5 in</figcaption></figure></div>
+</article>
+
+<article class="series dark">
+<header><div><h3>Hold still while we do your portrait, so you can begin looking like it right away</h3><p class="meta">Oil on canvas, 2018 to 2023</p></div>
+<div><p>In this series I play with pregnancy and the feeling of inhabitation that comes before it. Drawing from the social commentary around me, where I often find myself reduced to an ornament cast for a specific purpose, the work reflects an inner fear: that womanhood does not come effortlessly. It is something I must study, learn and imitate.</p>
+<p>The paintings are a quiet mockery of the system I am part of, and a response to the portrayal of womanhood by artisans of history and common society, who have upheld a version of femininity that feels entirely external to me. Being both artist and muse, I explore my own ability to perform: to act, to pose, to imitate. The works form a cycle of repetition, a loop of imitation, objectification and self-objectification.</p>
+<p>In historic art, the women portrayed are looked at but do not look at the viewer. Men possess the gaze; she watches you watch her. Self-objectification is not necessarily narcissism. It is a psychological strategy that lets women anticipate, and so exert some control over, how they will be viewed and treated.</p>
+<p>The mirror image, or sister figure, is my attempt to redefine my relationship with myself and with the viewer. I cultivate an alter ego who reclaims her body language, looks back at the viewer, and steps out of the cycle of being painted as weak, lacking or solely decorative.</p></div></header>
+<div class="masonry"><figure class=""><button class="zoom" data-src="p-seated.jpg" data-cap="Oil on canvas. Seated self-portrait"><img src="p-seated.jpg" alt="Oil on canvas. Seated self-portrait" loading="lazy"></button><figcaption>Oil on canvas. Seated self-portrait</figcaption></figure><figure class=""><button class="zoom" data-src="p-standing.jpg" data-cap="Oil on canvas. Standing figure in a gilded frame"><img src="p-standing.jpg" alt="Oil on canvas. Standing figure in a gilded frame" loading="lazy"></button><figcaption>Oil on canvas. Standing figure in a gilded frame</figcaption></figure><figure class=""><button class="zoom" data-src="p-reclining.jpg" data-cap="Oil on canvas. Reclining figure, framed"><img src="p-reclining.jpg" alt="Oil on canvas. Reclining figure, framed" loading="lazy"></button><figcaption>Oil on canvas. Reclining figure, framed</figcaption></figure><figure class=""><button class="zoom" data-src="p-back.jpg" data-cap="Oil on canvas. Figure seen from behind"><img src="p-back.jpg" alt="Oil on canvas. Figure seen from behind" loading="lazy"></button><figcaption>Oil on canvas. Figure seen from behind</figcaption></figure><figure class=""><button class="zoom" data-src="p-green.jpg" data-cap="Oil on canvas. Figure in a red sari and green blouse"><img src="p-green.jpg" alt="Oil on canvas. Figure in a red sari and green blouse" loading="lazy"></button><figcaption>Oil on canvas. Figure in a red sari and green blouse</figcaption></figure><figure class=""><button class="zoom" data-src="p-sisters.jpg" data-cap="Oil on canvas. The mirror image, or sister figure"><img src="p-sisters.jpg" alt="Oil on canvas. The mirror image, or sister figure" loading="lazy"></button><figcaption>Oil on canvas. The mirror image, or sister figure</figcaption></figure><figure class=""><button class="zoom" data-src="p-detail-face.jpg" data-cap="Oil on canvas, detail"><img src="p-detail-face.jpg" alt="Oil on canvas, detail" loading="lazy"></button><figcaption>Oil on canvas, detail</figcaption></figure><figure class=""><button class="zoom" data-src="p-reclining-detail.jpg" data-cap="Oil on canvas, detail"><img src="p-reclining-detail.jpg" alt="Oil on canvas, detail" loading="lazy"></button><figcaption>Oil on canvas, detail</figcaption></figure><figure class=""><button class="zoom" data-src="p-green-detail.jpg" data-cap="Oil on canvas, detail"><img src="p-green-detail.jpg" alt="Oil on canvas, detail" loading="lazy"></button><figcaption>Oil on canvas, detail</figcaption></figure><figure class=""><button class="zoom" data-src="p-sisters-detail.jpg" data-cap="Oil on canvas, detail"><img src="p-sisters-detail.jpg" alt="Oil on canvas, detail" loading="lazy"></button><figcaption>Oil on canvas, detail</figcaption></figure></div>
+</article>
+</section>
+
+<style>
+.cv{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:56px}
+.cv h3{font-family:var(--display);font-weight:400;font-size:28px;margin:0 0 10px}
+.cv ul{list-style:none;margin:0 0 36px;padding:0}
+.cv li{padding:9px 0;border-top:1px solid var(--line);font-size:16px}
+.cv .two{columns:2 280px;column-gap:40px}.cv .two li{break-inside:avoid}
+.cv p{margin:0 0 6px}.cv .sub{color:var(--mute);font-size:15px;margin-bottom:30px;max-width:58ch}
+@media(max-width:820px){.cv{grid-template-columns:1fr;gap:12px}}
+</style>
+<section class="section wrap" id="cv"><div class="cv">
+<div><p class="label">Curriculum</p><h2>Exhibitions &amp; education</h2></div>
+<div>
+<h3>Education</h3>
+<p>National College of Arts, 2014 to 2018</p><p class="sub">Bachelors in Fine Arts (Honours). Key courses: Painting, Sculpture, Drawing, Critical Practice, History of Art, Art Seminar.</p>
+<h3>Residency</h3>
+<p>Fearless Collective, online residency &ldquo;Breath&rdquo;, South Asian women, gender violence and child labor</p><p class="sub">Created a public mural addressing gender violence and child labor, working with South Asian women artists to raise awareness and spark conversations on human rights and social justice.</p>
+<h3>Selected exhibitions</h3>
+<ul class="two"><li>Sanat Gallery, Faramony</li><li>Islamabad Literary Festival, The Day After</li><li>Sanat Gallery, Unfolding Stories (two-person show)</li><li>COMO Museum, Photographs</li><li>PNCA, Woman's Day Exhibition</li><li>COMO Museum, Sculptor/Sculpture</li><li>Jaipur Art Book Depot, India</li><li>VASL, Sharjah Art Foundation, Zines at Focal Point</li><li>COMO Museum, Self Portraits</li><li>PNCA, Violence Against Women</li><li>Islamabad Art Festival, NCA</li><li>Lahore Biennale, River in an Ocean</li><li>Sanat Initiative, Bulb</li><li>PNCA, Women Empowerment</li><li>Ejaz Gallery, Melding II</li><li>Nomad Gallery (three-person show)</li><li>Pakistan Art Forum, Collectors Soiree</li><li>NCA Graduate Show, Islamabad</li><li>Satrang Gallery, UN Zero Hunger</li><li>Satrang Gallery, UNHCR World Refugee Day</li></ul>
+</div></div></section>
+
+<style>
+.contact{margin-top:0;background:var(--deep);color:#ece7de;padding:84px 0 72px}
+.contact .in{max-width:1280px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:48px;align-items:end}
+.contact h2{color:#f5f1e8;font-size:clamp(40px,6vw,84px);margin:0}
+.contact .label{color:#c9a24e}
+.contact ul{list-style:none;margin:0;padding:0;font-size:19px}
+.contact li{padding:8px 0}.contact a{text-decoration:none;border-bottom:1px solid #c9a24e}
+.contact small{display:block;max-width:1280px;margin:56px auto 0;padding:0 24px;color:#a39c90;font-size:13px;letter-spacing:.06em}
+@media(max-width:720px){.contact .in{grid-template-columns:1fr;gap:28px}}
+</style>
+</main>
+<footer class="contact" id="contact"><div class="in">
+<div><p class="label">Contact</p><h2>Say hello</h2></div>
+<ul><li><a href="mailto:ujala.h94@gmail.com">ujala.h94@gmail.com</a></li>
+<li><a href="https://www.instagram.com/ujala.h/" target="_blank" rel="noopener">Instagram @ujala.h</a></li></ul></div>
+<small>&copy; Ujala Hayat. All works and images are the artist&rsquo;s own.</small></footer>
+
+<style>
+.lb{position:fixed;inset:0;z-index:20;background:rgba(14,12,10,.94);display:none;flex-direction:column;align-items:center;justify-content:center;padding:24px;gap:14px}
+.lb.on{display:flex}
+.lb img{max-width:min(94vw,1400px);max-height:78vh;object-fit:contain}
+.lb p{color:#e8e2d6;font-size:14px;letter-spacing:.06em;margin:0;text-align:center;max-width:70ch}
+.lb button{position:absolute;background:none;border:1px solid #6d675f;color:#f1ece2;width:44px;height:44px;border-radius:50%;font-size:20px;cursor:pointer}
+.lb button:hover{border-color:#c9a24e;color:#c9a24e}
+.lb .x{top:18px;right:18px}.lb .pv{left:16px;top:50%}.lb .nx{right:16px;top:50%}
+</style>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer">
+<button class="x" id="lx" aria-label="Close">&times;</button><button class="pv" id="lp" aria-label="Previous">&lsaquo;</button><button class="nx" id="ln" aria-label="Next">&rsaquo;</button>
+<img id="li" alt=""><p id="lc"></p></div>
+<script>
+(function(){
+var all=[].slice.call(document.querySelectorAll('.zoom')),i=0,lb=document.getElementById('lb'),im=document.getElementById('li'),cp=document.getElementById('lc'),last=null;
+function show(n){i=(n+all.length)%all.length;var b=all[i];im.src=b.dataset.src;im.alt=b.dataset.cap;cp.textContent=b.dataset.cap;}
+function open(n){last=document.activeElement;show(n);lb.classList.add('on');document.getElementById('lx').focus();}
+function close(){lb.classList.remove('on');if(last)last.focus();}
+all.forEach(function(b,n){b.addEventListener('click',function(){open(n)})});
+document.getElementById('lx').onclick=close;
+document.getElementById('lp').onclick=function(){show(i-1)};
+document.getElementById('ln').onclick=function(){show(i+1)};
+lb.addEventListener('click',function(e){if(e.target===lb)close()});
+document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;
+if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1);});
+})();
+</script>
+</body>
+</html>
